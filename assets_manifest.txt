@@ -700,3 +700,9 @@ images/teleports/sf_rob.png
 images/teleports/sf_taxi1.png
 images/teleports/sf_taxi2.png
 images/teleports/sf_truck.png
+images/clickwarp/small_yellow.png
+images/clickwarp/yellow1.png
+images/clickwarp/yellow2.png
+images/clickwarp/green.png
+images/clickwarp/blue.png
+images/clickwarp/red.png
