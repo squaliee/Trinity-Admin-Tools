@@ -706,3 +706,6 @@ images/clickwarp/yellow2.png
 images/clickwarp/green.png
 images/clickwarp/blue.png
 images/clickwarp/red.png
+images/chats/chat-advert.png
+images/chats/chat-helper.png
+images/chats/chat-admchat.png
