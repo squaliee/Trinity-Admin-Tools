@@ -709,3 +709,4 @@ images/clickwarp/red.png
 images/chats/chat-advert.png
 images/chats/chat-helper.png
 images/chats/chat-admchat.png
+images/chats/chat-report.png
